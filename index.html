@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditi Tyagi - Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            padding: 60px 40px;
+            text-align: center;
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .header p {
+            font-size: 1.3em;
+            opacity: 0.95;
+        }
+
+        .section {
+            padding: 40px;
+        }
+
+        .section-title {
+            font-size: 2em;
+            margin-bottom: 25px;
+            color: #764ba2;
+            border-bottom: 3px solid #f093fb;
+            padding-bottom: 10px;
+        }
+
+        .pros-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .pro-card {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .pro-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .pro-card h3 {
+            color: #764ba2;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+
+        .pro-card p {
+            color: #555;
+            font-size: 0.95em;
+        }
+
+        .about-text {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 30px;
+            border-radius: 15px;
+            line-height: 2;
+            color: #333;
+            font-size: 1.1em;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-text strong {
+            color: #764ba2;
+            font-size: 1.1em;
+        }
+
+        .about-text em {
+            color: #f5576c;
+            font-style: italic;
+        }
+
+        .connect-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px;
+            text-align: center;
+        }
+
+        .connect-section .section-title {
+            color: white;
+            border-bottom: 3px solid #f093fb;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        .social-link {
+            background: white;
+            padding: 20px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            color: #764ba2;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .social-link:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+            background: #f093fb;
+            color: white;
+        }
+
+        .icon {
+            font-size: 1.5em;
+        }
+
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .section {
+                padding: 25px;
+            }
+            
+            .pros-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <div class="header">
+            <h1>ADITI TYAGI</h1>
+            <p>💻 Computer Science Student | 🎓 First Year | 🚀 Future Innovator</p>
+        </div>
+
+        <!-- Strengths Section -->
+        <div class="section">
+            <h2 class="section-title">My Strengths</h2>
+            <div class="pros-grid">
+                <div class="pro-card">
+                    <h3>🚀 Quick Learner</h3>
+                    <p>Rapidly adapts to new technologies and programming concepts</p>
+                </div>
+                <div class="pro-card">
+                    <h3>💡 Problem Solver</h3>
+                    <p>Analytical mindset with strong logical thinking abilities</p>
+                </div>
+                <div class="pro-card">
+                    <h3>💻 Coding Enthusiast</h3>
+                    <p>Passionate about programming and building innovative solutions</p>
+                </div>
+                <div class="pro-card">
+                    <h3>🤝 Team Player</h3>
+                    <p>Excellent collaboration and communication skills</p>
+                </div>
+                <div class="pro-card">
+                    <h3>📚 Dedicated</h3>
+                    <p>Committed to continuous learning and self-improvement</p>
+                </div>
+                <div class="pro-card">
+                    <h3>🎯 Detail-Oriented</h3>
+                    <p>Focused on writing clean, efficient, and well-documented code</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Me Section -->
+        <div class="section">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-text">
+                <p>
+                    🌟 <strong>Welcome to my digital space!</strong> I'm Aditi Tyagi, a passionate first-year Computer Science student 
+                    on an <em>exciting adventure</em> through the fascinating world of code, algorithms, and innovation. 
+                    <br><br>
+                    💻 <strong>What drives me?</strong> The thrill of transforming ideas into reality through programming! Every line of code 
+                    I write brings me closer to mastering the art of problem-solving and creating solutions that matter. 
+                    <br><br>
+                    🚀 <strong>My vision?</strong> To harness the limitless power of technology to build impactful projects that make a difference. 
+                    I'm not just learning Computer Science – I'm preparing to shape the future of tech, one project at a time.
+                    <br><br>
+                    🤝 <strong>Let's collaborate!</strong> I'm always eager to connect with fellow tech enthusiasts, dive into innovative projects, 
+                    and grow together in this ever-evolving digital landscape. The journey has just begun, and I'm excited for what's ahead!
+                </p>
+            </div>
+        </div>
+
+        <!-- Connect Section -->
+        <div class="connect-section">
+            <h2 class="section-title">Connect With Me</h2>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/aditi-tyagi-152ab2397" class="social-link" target="_blank">
+                    <span class="icon">💼</span>
+                    LinkedIn
+                </a>
+                <a href="https://github.com/aditi25001018-droid" class="social-link" target="_blank">
+                    <span class="icon">🐱</span>
+                    GitHub
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
